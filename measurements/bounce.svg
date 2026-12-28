@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="875" viewBox="0 0 1100 875" role="img" aria-labelledby="title desc">
+<title id="title">Брязкіт контактів кнопки на GPIO16</title>
+<desc id="desc">10 контрольних натискань. На відпусканні 9 брязкіт 1028 мкс. Швидкі натискання 3 і 10 дають по 2 спади.</desc>
+<rect width="1100" height="875" fill="#ffffff"/><g font-family="Arial, sans-serif">
+<text x="38.000" y="41.000" font-size="17" fill="#006e70" font-weight="bold" text-anchor="start">ESP32-S3    /    GPIO16    /    D0    ·    1 млн відліків/с    ·    крок 1 мкс</text>
+<text x="38.000" y="88.000" font-size="36" fill="#142e45" font-weight="bold" text-anchor="start">Брязкіт контактів кнопки</text>
+<text x="38.000" y="125.000" font-size="20" fill="#142e45" font-weight="normal" text-anchor="start">Контрольна серія   ·   10 натискань, 10 спадів на D0 і 10 переривань при замиканні</text>
+<text x="64.000" y="197.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">1</text>
+<text x="64.000" y="250.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">0</text>
+<line x1="102.972" y1="183.000" x2="102.972" y2="253.000" stroke="#cfdae3"/>
+<text x="102.972" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">0</text>
+<line x1="192.877" y1="183.000" x2="192.877" y2="253.000" stroke="#cfdae3"/>
+<text x="192.877" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">1</text>
+<line x1="282.783" y1="183.000" x2="282.783" y2="253.000" stroke="#cfdae3"/>
+<text x="282.783" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">2</text>
+<line x1="372.689" y1="183.000" x2="372.689" y2="253.000" stroke="#cfdae3"/>
+<text x="372.689" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">3</text>
+<line x1="462.594" y1="183.000" x2="462.594" y2="253.000" stroke="#cfdae3"/>
+<text x="462.594" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">4</text>
+<line x1="552.500" y1="183.000" x2="552.500" y2="253.000" stroke="#cfdae3"/>
+<text x="552.500" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">5</text>
+<line x1="642.406" y1="183.000" x2="642.406" y2="253.000" stroke="#cfdae3"/>
+<text x="642.406" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">6</text>
+<line x1="732.311" y1="183.000" x2="732.311" y2="253.000" stroke="#cfdae3"/>
+<text x="732.311" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">7</text>
+<line x1="822.217" y1="183.000" x2="822.217" y2="253.000" stroke="#cfdae3"/>
+<text x="822.217" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">8</text>
+<line x1="912.123" y1="183.000" x2="912.123" y2="253.000" stroke="#cfdae3"/>
+<text x="912.123" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">9</text>
+<line x1="1002.028" y1="183.000" x2="1002.028" y2="253.000" stroke="#cfdae3"/>
+<text x="1002.028" y="274.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">10</text>
+<line x1="76.000" y1="192.000" x2="1029.000" y2="192.000" stroke="#cfdae3"/>
+<line x1="76.000" y1="245.000" x2="1029.000" y2="245.000" stroke="#cfdae3"/>
+<path d="M76 192 H102.97170 V245 H136.79358 V192 H162.15309 V245 H212.68340 V192 H235.51431 V245 H302.03137 V192 H330.11053 V245 H394.09360 V192 H421.51474 V245 H488.47117 V192 H518.63020 V245 H586.47427 V192 H625.29625 V245 H685.56649 V192 H722.06630 V245 H788.05346 V192 H829.76519 V245 H898.89536 V192 H898.89545 V245 H898.97412 V192 H898.97691 V245 H898.98778 V192 H927.67740 V245 H997.58148 V192 H1029" fill="none" stroke="#006e70" stroke-width="3" stroke-linejoin="round"/>
+<text x="119.883" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">1</text>
+<text x="187.418" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">2</text>
+<text x="268.773" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">3</text>
+<text x="362.102" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">4</text>
+<text x="454.993" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">5</text>
+<text x="552.552" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">6</text>
+<text x="655.431" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">7</text>
+<text x="755.060" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">8</text>
+<text x="864.330" y="175.000" font-size="16" fill="#af490d" font-weight="bold" text-anchor="middle">9</text>
+<text x="962.629" y="175.000" font-size="16" fill="#142e45" font-weight="bold" text-anchor="middle">10</text>
+<circle cx="898.895" cy="192" r="5" fill="#af490d"/>
+<text x="552.000" y="302.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="middle">Час від першого натискання, с</text>
+<line x1="38.000" y1="326.000" x2="1062.000" y2="326.000" stroke="#cfdae3"/>
+<text x="38.000" y="364.000" font-size="24" fill="#142e45" font-weight="bold" text-anchor="start">Відпускання №9</text>
+<text x="1060.000" y="364.000" font-size="19" fill="#af490d" font-weight="bold" text-anchor="end">Два повторні спади за 1,028 мс</text>
+<text x="38.000" y="396.000" font-size="17" fill="#486074" font-weight="normal" text-anchor="start">Увесь брязкіт, мкс</text>
+<text x="772.000" y="396.000" font-size="17" fill="#486074" font-weight="normal" text-anchor="start">Перший імпульс, мкс</text>
+<text x="64.000" y="431.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">1</text>
+<text x="64.000" y="493.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">0</text>
+<line x1="111.339" y1="417.000" x2="111.339" y2="496.000" stroke="#cfdae3"/>
+<text x="111.339" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">0</text>
+<line x1="212.306" y1="417.000" x2="212.306" y2="496.000" stroke="#cfdae3"/>
+<text x="212.306" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">200</text>
+<line x1="313.274" y1="417.000" x2="313.274" y2="496.000" stroke="#cfdae3"/>
+<text x="313.274" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">400</text>
+<line x1="414.242" y1="417.000" x2="414.242" y2="496.000" stroke="#cfdae3"/>
+<text x="414.242" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">600</text>
+<line x1="515.210" y1="417.000" x2="515.210" y2="496.000" stroke="#cfdae3"/>
+<text x="515.210" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">800</text>
+<line x1="630.313" y1="417.000" x2="630.313" y2="496.000" stroke="#cfdae3"/>
+<text x="630.313" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">1028</text>
+<line x1="76.000" y1="426.000" x2="702.000" y2="426.000" stroke="#cfdae3"/>
+<line x1="76.000" y1="488.000" x2="702.000" y2="488.000" stroke="#cfdae3"/>
+<path d="M76 488 H111.33871 V426 H111.84355 V488 H553.57742 V426 H569.22742 V488 H630.31290 V426 H702" fill="none" stroke="#af490d" stroke-width="3" stroke-linejoin="round"/>
+<text x="789.000" y="431.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">1</text>
+<text x="789.000" y="493.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">0</text>
+<line x1="839.000" y1="417.000" x2="839.000" y2="496.000" stroke="#cfdae3"/>
+<text x="839.000" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">0</text>
+<line x1="877.000" y1="417.000" x2="877.000" y2="496.000" stroke="#cfdae3"/>
+<text x="877.000" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">1</text>
+<line x1="915.000" y1="417.000" x2="915.000" y2="496.000" stroke="#cfdae3"/>
+<text x="915.000" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">2</text>
+<line x1="953.000" y1="417.000" x2="953.000" y2="496.000" stroke="#cfdae3"/>
+<text x="953.000" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">3</text>
+<line x1="991.000" y1="417.000" x2="991.000" y2="496.000" stroke="#cfdae3"/>
+<text x="991.000" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">4</text>
+<line x1="1029.000" y1="417.000" x2="1029.000" y2="496.000" stroke="#cfdae3"/>
+<text x="1029.000" y="517.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">5</text>
+<line x1="801.000" y1="426.000" x2="1029.000" y2="426.000" stroke="#cfdae3"/>
+<line x1="801.000" y1="488.000" x2="1029.000" y2="488.000" stroke="#cfdae3"/>
+<path d="M801 488 H839.00000 V426 H877.00000 V488 H1029" fill="none" stroke="#af490d" stroke-width="3" stroke-linejoin="round"/>
+<text x="38.000" y="558.000" font-size="17" fill="#486074" font-weight="normal" text-anchor="start">Перше повернення до HIGH тривало тільки один відлік. Стійкий HIGH з’явився через 1 028 мкс.</text>
+<line x1="38.000" y1="586.000" x2="1062.000" y2="586.000" stroke="#cfdae3"/>
+<text x="38.000" y="625.000" font-size="24" fill="#142e45" font-weight="bold" text-anchor="start">Швидка серія</text>
+<text x="1060.000" y="625.000" font-size="19" fill="#006e70" font-weight="bold" text-anchor="end">По два спади на обох пристроях</text>
+<text x="51.000" y="664.000" font-size="18" fill="#142e45" font-weight="bold" text-anchor="start">№3   ·   Брязкіт 4 мкс</text>
+<text x="64.000" y="699.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">1</text>
+<text x="64.000" y="759.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">0</text>
+<line x1="118.600" y1="685.000" x2="118.600" y2="762.000" stroke="#cfdae3"/>
+<text x="118.600" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">0</text>
+<line x1="203.800" y1="685.000" x2="203.800" y2="762.000" stroke="#cfdae3"/>
+<text x="203.800" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">2</text>
+<line x1="289.000" y1="685.000" x2="289.000" y2="762.000" stroke="#cfdae3"/>
+<text x="289.000" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">4</text>
+<line x1="374.200" y1="685.000" x2="374.200" y2="762.000" stroke="#cfdae3"/>
+<text x="374.200" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">6</text>
+<line x1="459.400" y1="685.000" x2="459.400" y2="762.000" stroke="#cfdae3"/>
+<text x="459.400" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">8</text>
+<line x1="76.000" y1="694.000" x2="502.000" y2="694.000" stroke="#cfdae3"/>
+<line x1="76.000" y1="754.000" x2="502.000" y2="754.000" stroke="#cfdae3"/>
+<path d="M76 694 H118.60000 V754 H203.80000 V694 H289.00000 V754 H502" fill="none" stroke="#006e70" stroke-width="3" stroke-linejoin="round"/>
+<text x="578.000" y="664.000" font-size="18" fill="#142e45" font-weight="bold" text-anchor="start">№10   ·   Брязкіт 6 мкс</text>
+<text x="591.000" y="699.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">1</text>
+<text x="591.000" y="759.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="end">0</text>
+<line x1="645.600" y1="685.000" x2="645.600" y2="762.000" stroke="#cfdae3"/>
+<text x="645.600" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">0</text>
+<line x1="730.800" y1="685.000" x2="730.800" y2="762.000" stroke="#cfdae3"/>
+<text x="730.800" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">2</text>
+<line x1="816.000" y1="685.000" x2="816.000" y2="762.000" stroke="#cfdae3"/>
+<text x="816.000" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">4</text>
+<line x1="901.200" y1="685.000" x2="901.200" y2="762.000" stroke="#cfdae3"/>
+<text x="901.200" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">6</text>
+<line x1="986.400" y1="685.000" x2="986.400" y2="762.000" stroke="#cfdae3"/>
+<text x="986.400" y="783.000" font-size="15" fill="#486074" font-weight="normal" text-anchor="middle">8</text>
+<line x1="603.000" y1="694.000" x2="1029.000" y2="694.000" stroke="#cfdae3"/>
+<line x1="603.000" y1="754.000" x2="1029.000" y2="754.000" stroke="#cfdae3"/>
+<path d="M603 694 H645.60000 V754 H816.00000 V694 H901.20000 V754 H1029" fill="none" stroke="#006e70" stroke-width="3" stroke-linejoin="round"/>
+<text x="552.000" y="815.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="middle">Час від першого спаду, мкс</text>
+<text x="38.000" y="850.000" font-size="16" fill="#486074" font-weight="normal" text-anchor="start">1 — контакт розімкнений    ·    0 — контакт замкнений    ·    Переривання спрацьовує при переході 1 → 0.</text>
+</g></svg>

@@ -1,0 +1,43 @@
+STATUS mode=1 level=1 raw=0 count=0 lost=0
+EDGE us=12417950 raw=1 count=1
+EDGE us=12619462 raw=2 count=2
+EDGE us=12619465 raw=3 count=3
+EDGE us=13146436 raw=4 count=4
+EDGE us=13371935 raw=5 count=5
+EDGE us=13371938 raw=6 count=6
+EDGE us=13958017 raw=7 count=7
+EDGE us=14133154 raw=8 count=8
+EDGE us=14133157 raw=9 count=9
+EDGE us=14741340 raw=10 count=10
+EDGE us=14917885 raw=11 count=11
+EDGE us=14917888 raw=12 count=12
+EDGE us=15614181 raw=13 count=13
+EDGE us=15776684 raw=14 count=14
+STATUS mode=1 level=1 raw=14 count=14 lost=0
+STATUS mode=2 level=1 raw=0 count=0 lost=0
+EDGE us=52674266 raw=1 count=1
+EDGE us=52838847 raw=2 count=2
+EDGE us=53518224 raw=3 count=3
+EDGE us=53663799 raw=4 count=4
+EDGE us=54359834 raw=5 count=5
+EDGE us=54531253 raw=6 count=6
+EDGE us=55153783 raw=7 count=7
+EDGE us=55368036 raw=8 count=8
+EDGE us=55964743 raw=9 count=9
+EDGE us=56160138 raw=10 count=10
+EDGE us=56160141 raw=11 count=10
+STATUS mode=2 level=1 raw=11 count=10 lost=0
+STATUS mode=3 level=1 raw=0 count=0 lost=0
+PRESS us=84635667 count=1
+PRESS us=85429507 count=2
+PRESS us=86278168 count=3
+PRESS us=87087456 count=4
+PRESS us=87867944 count=5
+STATUS mode=3 level=1 raw=0 count=5 lost=0
+STATUS mode=4 level=1 raw=0 count=0 lost=0
+PRESS us=112413356 count=1
+PRESS us=113308940 count=2
+PRESS us=114149484 count=3
+PRESS us=114955004 count=4
+PRESS us=115715497 count=5
+STATUS mode=4 level=1 raw=0 count=5 lost=0

@@ -1,0 +1,30 @@
+STATUS mode=1 level=1 raw=0 count=0 lost=0
+EDGE us=15169393 raw=1 count=1
+EDGE us=15312564 raw=2 count=2
+EDGE us=15765105 raw=3 count=3
+EDGE us=16391723 raw=4 count=4
+EDGE us=17055197 raw=5 count=5
+EDGE us=17780552 raw=6 count=6
+STATUS mode=1 level=1 raw=6 count=6 lost=0
+STATUS mode=2 level=1 raw=0 count=0 lost=0
+EDGE us=54127944 raw=1 count=1
+EDGE us=54800224 raw=2 count=2
+EDGE us=54944637 raw=3 count=3
+EDGE us=55523377 raw=4 count=4
+EDGE us=56168310 raw=5 count=5
+EDGE us=56795291 raw=6 count=6
+STATUS mode=2 level=1 raw=6 count=6 lost=0
+STATUS mode=3 level=1 raw=0 count=0 lost=0
+PRESS us=86949574 count=1
+PRESS us=87632546 count=2
+PRESS us=88351939 count=3
+PRESS us=89053101 count=4
+PRESS us=89775066 count=5
+STATUS mode=3 level=1 raw=0 count=5 lost=0
+STATUS mode=4 level=1 raw=0 count=0 lost=0
+PRESS us=116838779 count=1
+PRESS us=117709341 count=2
+PRESS us=118559891 count=3
+PRESS us=119370423 count=4
+PRESS us=120130911 count=5
+STATUS mode=4 level=1 raw=0 count=5 lost=0

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410" role="img" aria-labelledby="title desc">
+  <title id="title">Світлофор на ESP32-S3. Рівні виходів за журналом UART</title>
+  <desc id="desc">Зелений світиться 5 секунд, тричі блимає, потім на 2 секунди вмикається жовтий. Червоний світиться 7 секунд, останні 2 разом із жовтим. Унизу показано три періоди окремого режиму миготливого жовтого.</desc>
+  <rect width="1000" height="410" rx="16" fill="#111d2c"/>
+  <g font-family="Arial, sans-serif" fill="#f3f7fc">
+    <g font-size="23" font-weight="700">
+      <text x="30" y="44">Звичайний цикл</text>
+      <text x="30" y="296">Миготливий жовтий</text>
+    </g>
+    <g font-size="16" fill="#bfcedf" text-anchor="end">
+      <text x="954" y="43">ESP32-S3  ·  17 с  ·  кольором позначено HIGH</text>
+      <text x="954" y="295">Перші 3 с  ·  500 мс світло / 500 мс пауза</text>
+    </g>
+    <g stroke="#405066" stroke-width="1">
+      <path d="M172 92V231 M402 92V231 M540 92V231 M632 92V231 M862 92V231 M954 92V231"/>
+      <path d="M30 253H970"/>
+    </g>
+    <g fill="#bfcedf" font-size="16" text-anchor="middle">
+      <text x="172" y="81">0 с</text><text x="402" y="81">5 с</text>
+      <text x="540" y="81">8 с</text><text x="632" y="81">10 с</text>
+      <text x="862" y="81">15 с</text><text x="954" y="81">17 с</text>
+      <text x="172" y="383">0 с</text><text x="432" y="383">1 с</text>
+      <text x="692" y="383">2 с</text><text x="952" y="383">3 с</text>
+    </g>
+    <g font-size="17">
+      <text x="30" y="119">Червоний</text><text x="30" y="167">Жовтий</text>
+      <text x="30" y="215">Зелений</text><text x="30" y="342">Жовтий</text>
+    </g>
+    <g fill="#29394e">
+      <rect x="172" y="100" width="782" height="26" rx="4"/>
+      <rect x="172" y="148" width="782" height="26" rx="4"/>
+      <rect x="172" y="196" width="782" height="26" rx="4"/>
+      <rect x="172" y="323" width="780" height="26" rx="4"/>
+    </g>
+    <rect fill="#ff6965" x="632" y="100" width="322" height="26" rx="4"/>
+    <g fill="#ffd14d">
+      <rect x="540" y="148" width="92" height="26" rx="4"/>
+      <rect x="862" y="148" width="92" height="26" rx="4"/>
+      <rect x="172" y="323" width="130" height="26" rx="4"/>
+      <rect x="432" y="323" width="130" height="26" rx="4"/>
+      <rect x="692" y="323" width="130" height="26" rx="4"/>
+    </g>
+    <g fill="#3cdb9e">
+      <rect x="172" y="196" width="230" height="26" rx="4"/>
+      <rect x="425" y="196" width="23" height="26" rx="4"/>
+      <rect x="471" y="196" width="23" height="26" rx="4"/>
+      <rect x="517" y="196" width="23" height="26" rx="4"/>
+    </g>
+  </g>
+</svg>

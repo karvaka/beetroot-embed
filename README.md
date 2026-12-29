@@ -4,6 +4,7 @@
 
 | Середовище | Вправа | Матеріали |
 | --- | --- | --- |
+| `traffic_light` | Світлофор на ESP32-S3 | [Код](src/traffic_light.cpp) · [Стани](include/TrafficLight.h) · [Підключення та результат](docs/traffic-light.md) |
 | `fan_timer`, `fan_timer_demo` | Витяжний вентилятор на апаратному таймері ESP32-S3 | [Код](src/fan_timer.cpp) · [Режими та перевірка](docs/fan-timer.md) · [Журнал UART](measurements/fan-demo.log) |
 | `esp32s3_debounce` | Усунення брязкоту кнопки на ESP32-S3 | [Код](src/esp32s3_debounce.cpp) · [Схема, результати й порівняння](docs/debounce.md) |
 | `stm32f411_three_leds` | Три незалежні таймери на STM32F411 | [Код](src/stm32f411_three_leds.cpp) · [Підключення](#три-світлодіоди-на-stm32f411) |

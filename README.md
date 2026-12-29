@@ -4,6 +4,7 @@
 
 | Середовище | Вправа | Матеріали |
 | --- | --- | --- |
+| `esp32s3_debounce` | Усунення брязкоту кнопки на ESP32-S3 | [Код](src/esp32s3_debounce.cpp) · [Схема, результати й порівняння](docs/debounce.md) |
 | `stm32f411_three_leds` | Три незалежні таймери на STM32F411 | [Код](src/stm32f411_three_leds.cpp) · [Підключення](#три-світлодіоди-на-stm32f411) |
 | `stm32f411_blink` | Вбудований світлодіод WeAct Black Pill | [Код](src/stm32f411_blink.cpp) · [Завантаження](#stm32f411-black-pill) |
 | `relay_timing` | Час замикання й розмикання реле | [Код](src/relay_timing.cpp) · [Методика](#вимірювання-часу-реле) |

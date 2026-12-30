@@ -4,6 +4,7 @@
 
 | Середовище | Вправа | Матеріали |
 | --- | --- | --- |
+| `stm32f411_pot_adc` | Потенціометр на STM32F411, напруга за номіналом і з корекцією за VREFINT | [Код](src/stm32f411_pot_adc.cpp) · [Формули](include/PotAdc.h) · [Звіт](docs/pot-adc.md) |
 | `stm32f411_ldr_sma` | Сутінковий світлодіод на STM32F411 з ADC1, SMA та гістерезисом | [Код](src/stm32f411_ldr_sma.cpp) · [Фільтр](include/LdrSwitch.h) · [Перевірка](docs/ldr-sma.md) |
 | `stm32f411_ldr` | Регулювання яскравості світлодіода за освітленням | [Код](src/stm32f411_ldr.cpp) · [Підключення](#фоторезистор-і-шим-на-stm32f411) |
 | `traffic_light` | Світлофор на ESP32-S3 | [Код](src/traffic_light.cpp) · [Стани](include/TrafficLight.h) · [Підключення та результат](docs/traffic-light.md) |
